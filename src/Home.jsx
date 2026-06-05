@@ -29,11 +29,10 @@ export default function Home() {
           padding: '1.5rem 0',
           borderBottom: '1px solid #f1f5f9'
         }}>
-          {/* Logo on Left */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: '700', fontSize: '1.1rem', letterSpacing: '-0.02em', color: '#0f172a' }}>
-            <img src={logoImg} alt="Mind Bridges Logo" style={{ height: '28px', width: 'auto', objectFit: 'contain' }} />
-            MIND BRIDGES
-          </div>
+          {/* Logo on Left (Enlarged, no text) */}
+          <Link to="/" style={{ display: 'flex', alignItems: 'center' }}>
+            <img src={logoImg} alt="Mind Bridges Logo" style={{ height: '44px', width: 'auto', objectFit: 'contain' }} />
+          </Link>
 
           {/* Center Navigation Links (Highnote visual aesthetic) */}
           <nav style={{ display: 'flex', gap: '2rem', alignItems: 'center' }} className="desktop-only-nav">
